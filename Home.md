@@ -1,6 +1,6 @@
 [Home](README.md) | [Cast](Cast.md) | [Collectibles](Collectibles.md)
 
-<img src="images/logo_stargazers_bug.svg" alt="StarGazers Logo" width="200px">
+<img src="images/logo_stargazers_bug.svg" alt="StarGazers Logo" width="200px" style="width:300px">
 
 # StarGazers
 
